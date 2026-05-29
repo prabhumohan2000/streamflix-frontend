@@ -1,0 +1,17 @@
+# Netlify Configuration for StreamFlix Frontend
+[build]
+  # Set base directory to frontend folder
+  base = "frontend"
+
+  # Build command
+  command = "npm run build"
+
+  # Publish directory (relative to base)
+  publish = ".next"
+
+# Environment variables (set these in Netlify UI)
+# NEXT_PUBLIC_BACKEND_URL = "https://your-backend-url.com"
+
+# Redirects and rewrites are handled by Next.js
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
