@@ -1,7 +1,7 @@
 # Netlify Configuration for StreamFlix Frontend
 [build]
-  # Set base directory to frontend folder
-  base = "frontend"
+  # Set base directory to project root
+  base = "."
 
   # Build command
   command = "npm run build"
